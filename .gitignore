@@ -1,0 +1,17 @@
+### Editor / OS
+.vscode/
+*.swp
+*~
+.DS_Store
+
+### Build
+build/
+*.o
+packet_sorter
+
+### Samples and outputs
+samples/
+*.pcap
+
+### Misc
+.idea/
